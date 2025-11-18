@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bioenergia Humana S.A. — Projeto Piloto</title>
+  <meta name="description" content="Transformamos dejetos humanos em biogás renovável. Coleta selada, biodigestão eficiente e educação para um ciclo energético circular." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-main: #f0fdf4;
+      --bg-soft: #ecfdf5;
+      --accent: #166534;
+      --accent-light: #22c55e;
+      --text: #171717;
+      --muted: #525252;
+      --card: #ffffff;
+      --transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+      --maxw: 1240px;
+    }
+    *, *::before, *::after { box-sizing: border-box; margin:0; padding:0; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg-main); color: var(--text); line-height: 1.7; overflow-x: hidden; }
+    h1,h2,h3,h4 { font-weight: 800; letter-spacing: -0.5px; }
+    a { color: inherit; text-decoration: none; }
+
+/* Parallax background layers */
+.parallax { position: fixed; inset: 0; z-index: -10; pointer-events: none; }
+.layer { position: absolute; width: 110%; height: 110%; background: radial-gradient(circle at var(--mouse-x, 50%) var(--mouse-y, 50%), rgba(34,197,94,0.07) 0%, transparent 50%); transition: transform 0.8s ease-out; }
+.layer:nth-child(2) { background: radial-gradient(circle at calc(100% - var(--mouse-x, 50%)) calc(100% - var(--mouse-y, 50%)), rgba(74,222,128,0.05) 0%, transparent 60%); opacity: 0.6; }
+
+/* Header brutalista */
+header { background: linear-gradient(135deg, #dcfce7 0%, #bbf7d0 100%); padding: 80px 0 120px; text-align: center; position: relative; }
+.logo-svg { width: 96px; height: 96px; fill: var(--accent); margin: 0 auto 20px; }
+h1 { font-size: 4.5rem; text-transform: uppercase; letter-spacing: 4px; color: var(--accent); margin-bottom: 12px; }
+.tagline { font-size: 1.4rem; color: var(--accent); font-weight: 600; }
+
+nav { margin-top: 60px; }
+nav a { display: inline-block; margin: 0 20px; font-size: 1.1rem; font-weight: 600; color: var(--accent); padding: 8px 0; border-bottom: 3px solid transparent; transition: var(--transition); }
+nav a:hover { border-bottom-color: var(--accent-light); }
+
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 32px; }
+
+/* Hero */
+.hero { margin-top: -80px; background: var(--card); padding: 80px 0; box-shadow: 0 -20px 40px rgba(0,0,0,0.05); }
+.hero h2 { font-size: 3rem; margin-bottom: 24px; color: var(--accent); }
+.hero p { font-size: 1.25rem; max-width: 800px; margin: 0 auto 40px; color: var(--text); }
+.cta-btn { display: inline-block; background: var(--accent); color: #fff; padding: 16px 32px; font-weight: 800; text-transform: uppercase; letter-spacing: 1px; transition: var(--transition); }
+.cta-btn:hover { background: var(--accent-light); transform: translateY(-4px); }
+
+/* KPI */
+.kpi { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px,1fr)); gap: 24px; margin: 60px 0; }
+.kpi-item { background: var(--bg-soft); padding: 32px; text-align: center; font-weight: 800; font-size: 1.4rem; color: var(--accent); }
+
+/* Services – 3 cards com hover lift */
+.services { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px,1fr)); gap: 32px; margin: 80px 0; }
+.service-card { background: var(--card); padding: 48px 32px; text-align: center; transition: var(--transition); box-shadow: 0 10px 30px rgba(0,0,0,0.06); }
+.service-card:hover { transform: translateY(-16px); box-shadow: 0 30px 60px rgba(0,0,0,0.12); }
+.service-card svg { width: 80px; height: 80px; fill: var(--accent-light); margin-bottom: 24px; transition: var(--transition); }
+.service-card:hover svg { fill: var(--accent); transform: scale(1.15); }
+.service-card h3 { font-size: 1.6rem; margin-bottom: 16px; }
+
+/* Sections */
+section { padding: 100px 0; }
+.alt { background: linear-gradient(135deg, #f0fdf4 0%, #ecfdf5 100%); }
+h2.section-title { font-size: 3rem; text-align: center; margin-bottom: 60px; color: var(--accent); }
+
+table { width: 100%; border-collapse: collapse; background: white; }
+th, td { padding: 16px; text-align: left; border-bottom: 1px solid #e5e7eb; }
+th { background: var(--bg-soft); font-weight: 800; color: var(--accent); }
+
+footer { background: var(--accent); color: #fff; padding: 60px 0; text-align: center; }
+.contact-info { font-size: 1.4rem; margin: 20px 0; }
+.contact-info a { color: #fff; text-decoration: underline; }
+
+/* Responsivo */
+@media (max-width: 768px) {
+  h1 { font-size: 3rem; }
+  .hero h2 { font-size: 2.2rem; }
+  .kpi, .services { grid-template-columns: 1fr; }
+  nav a { display: block; margin: 12px 0; }
+}  </style></head>
+<body>
+
+<div class="parallax">
+  <div class="layer"></div>
+  <div class="layer"></div>
+</div>
+
+<header>
+  <div class="wrap">
+    <svg class="logo-svg" viewBox="0 0 100 100"><path d="M50 10 L70 35 L65 65 L50 90 L35 65 L30 35 Z M50 25 L62 40 L58 60 L50 75 L42 60 L38 40 Z"/></svg>
+    <h1>Bioenergia Humana</h1>
+    <div class="tagline">Projeto Piloto</div>
+
+<nav>
+  <a href="#resumo">Resumo</a>
+  <a href="#servicos">Serviços</a>
+  <a href="#operacoes">Operações</a>
+  <a href="#financeiro">Financeiro</a>
+  <a href="#contato">Contato</a>
+</nav>  </div>
+</header>
+
+<div class="hero" id="resumo">
+  <div class="wrap">
+    <h2>De dejetos a energia renovável</h2>
+    <p>Coletamos dejetos humanos de forma selada e higiênica, transformamos em biogás limpo via biodigestão anaeróbica e promovemos educação para quebrar tabus e acelerar a transição energética circular.</p>
+    <a href="#servicos" class="cta-btn">Conheça nossos serviços</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="kpi">
+    <div class="kpi-item">1.000<span style="display:block;font-size:0.9rem;font-weight:600;">pessoas/dia (piloto)</span></div>
+    <div class="kpi-item">≈50 m³<span style="display:block;font-size:0.9rem;font-weight:600;">biogás/dia</span></div>
+    <div class="kpi-item">2026<span style="display:block;font-size:0.9rem;font-weight:600;">início de operação</span></div>
+  </div>
+
+  <div class="services" id="servicos">
+    <div class="service-card">
+      <svg viewBox="0 0 24 24"><path d="M12 2L2 12h3v8h14v-8h3L12 2zm0 4.5l5.5 5.5H16v5h-3v-3H11v3H8v-5H6.5L12 6.5z"/></svg>
+      <h3>Coleta & Logística</h3>
+      <p>Coleta selada em condomínios, hospitais e eventos com transporte dedicado e rastreável.</p>
+    </div>
+    <div class="service-card">
+      <svg viewBox="0 0 24 24"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-9 14l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+      <h3>Transformação em Biogás</h3>
+      <p>Biodigestão anaeróbica eficiente gerando biogás renovável para energia local.</p>
+    </div>
+    <div class="service-card">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+      <h3>Educação & Comunicação</h3>
+      <p>Palestras, materiais transparentes e campanhas para desmistificar o processo.</p>
+    </div>
+  </div>
+
+  <section id="operacoes" class="alt">
+    <div class="wrap">
+      <h2 class="section-title">Como funciona</h2>
+      <p style="max-width:800px;margin:0 auto 40px;text-align:center;font-size:1.2rem;">Processo simples, seguro e altamente controlado:</p>
+      <ol style="max-width:700px;margin:0 auto;font-size:1.2rem;line-height:2;">
+        <li>Coleta selada e transporte dedicado</li>
+        <li>Biodigestão anaeróbica em reatores fechados</li>
+        <li>Captura e purificação do biogás</li>
+        <li>Monitoramento sanitário contínuo</li>
+        <li>Distribuição do biogás ou uso local</li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="financeiro">
+    <div class="wrap">
+      <h2 class="section-title">Projeção financeira (piloto)</h2>
+      <table>
+        <tr><th>Item</th><th>Estimativa</th></tr>
+        <tr><td>Receita anual estimada</td><td>R$ 174.711</td></tr>
+        <tr><td>CAPEX inicial</td><td>R$ 475.000</td></tr>
+        <tr><td>OPEX anual</td><td>R$ 345.000</td></tr>
+        <tr><td>Necessidade total 1º ano</td><td>≈ R$ 645.000</td></tr>
+        <tr><td>Investimento sugerido</td><td>R$ 800.000</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <footer id="contato">
+    <div class="wrap">
+      <h3 style="font-size:2.5rem;margin-bottom:20px;">Entre em contato</h3>
+      <div class="contact-info">
+        <a href="mailto:contato@bioenergiahumana.com.br">contato@bioenergiahumana.com.br</a>
+
+        (82) 99321-4500 (WhatsApp)
+
+        (82) 3326-1000 (Fixo)
+      </div>
+      <p style="margin-top:40px;opacity:0.9;">Bioenergia Humana S.A. © 2025–2026 — Maceió, AL</p>
+    </div>
+  </footer>
+</div>
+
+<script>
+  // Navegação suave
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth' });
+      }
+    });
+  });
+
+  // Parallax suave com o mouse
+  document.addEventListener('mousemove', e => {
+    const x = (e.clientX / window.innerWidth) * 100 + '%';
+    const y = (e.clientY / window.innerHeight) * 100 + '%';
+    document.documentElement.style.setProperty('--mouse-x', x);
+    document.documentElement.style.setProperty('--mouse-y', y);
+  });
+</script>
+</body>
+</html>
+
